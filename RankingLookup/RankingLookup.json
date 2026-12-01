@@ -1,0 +1,7 @@
+{
+  "Author": "Kiyu",
+  "Name": "Ranking Lookup",
+  "Punchline": "右鍵玩家即可開啟 FFXIV 繁中服排行榜頁面。",
+  "Description": "在玩家右鍵選單加入「查詢排行榜」，點下後用瀏覽器開啟 ranking.init.engineer 上該玩家的頁面，自動帶入玩家名稱與伺服器。",
+  "Tags": ["ranking", "context menu"]
+}
