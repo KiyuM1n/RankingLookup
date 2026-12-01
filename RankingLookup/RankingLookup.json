@@ -2,6 +2,6 @@
   "Author": "Kiyu",
   "Name": "Ranking Lookup",
   "Punchline": "右鍵玩家即可開啟 FFXIV 繁中服排行榜頁面。",
-  "Description": "在玩家右鍵選單加入「查詢排行榜」，點下後用瀏覽器開啟 ranking.init.engineer 上該玩家的頁面，自動帶入玩家名稱與伺服器。",
+  "Description": "在玩家右鍵選單加入「查詢排行榜」，點下後用瀏覽器開啟該玩家的排行榜頁面，自動帶入玩家名稱與伺服器。網站預設為 ranking.init.engineer，可在設定切換成 ranking.xivtc.com，也可以調整前綴顏色。",
   "Tags": ["ranking", "context menu"]
 }
